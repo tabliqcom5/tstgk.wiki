@@ -1,0 +1,1 @@
+[تبلیغات در گوگل](https://www.tabliq.com/service/gads/)
